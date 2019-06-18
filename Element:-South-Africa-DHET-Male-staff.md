@@ -8,7 +8,7 @@ Male staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of per
 |-----|------|
 |Source| South Africa DHET|
 |Category| Staff demographics|
-|Scope | Ethnicity-Race |
+|Scope | Gender|
 |Type| int |
 |Unit of measure | Headcount, Full Time |
 |Time range | 2001 |
