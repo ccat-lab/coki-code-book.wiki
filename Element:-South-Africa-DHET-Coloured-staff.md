@@ -1,6 +1,6 @@
 # General comments
 
-Total white staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
+Total coloured staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
