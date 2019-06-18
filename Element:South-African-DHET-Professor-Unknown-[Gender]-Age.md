@@ -1,4 +1,4 @@
- General comments
+# General comments
 
 Total Professor Unknown [Gender] Age staff by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
 
