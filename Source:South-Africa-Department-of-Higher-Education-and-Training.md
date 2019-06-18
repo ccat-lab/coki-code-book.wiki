@@ -15,6 +15,6 @@ Some text here on where the data is obtained from, what it is used for and other
 |Access mode      | Online |
 
 # Data elements
-* A table of
+* [Total White Full Time Staff](https://github.com/ccat-lab/coki-code-book/wiki/Element:South-Africa-DHET-White-Staff)
 * linked data elements 
 
