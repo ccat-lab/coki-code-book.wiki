@@ -5,10 +5,10 @@ Some text here on where the data is obtained from, what it is used for and other
 |Info             | Value |
 |---              |----   |
 |Category         | Staff demographics      |
-|Scope            | Gender, Age, Seniority, Ethnicity |
+|Scope            | 3.3-3.5 Gender, Age, Ethnicity, Rank, Seniority, Qualification |
 |Staff type       | Professional - Instruction/Research, Executive/Administrative/Managerial, Specialist/Support, Non-Professional |
 |Name             | HEMIS      |
-|URL              | http://www.dhet.gov.za/SitePages/UniversityEducation.aspx?RootFolder=%2FHEMIS%2FStaff      |
+|URL              | http://www.dhet.gov.za/SitePages/UniversityEducation.aspx?RootFolder=%2FHEMIS%2FStaff |
 |Date URL confirmed | 20190618 |
 |Format           | xls,xlsx (multiple tables)      |
 |License or conditions| Unclear/Unknown |
