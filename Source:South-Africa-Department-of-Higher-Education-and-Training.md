@@ -1,0 +1,20 @@
+# Source summary
+
+Some text here on where the data is obtained from, what it is used for and other general characteristics in free text. General comments on quality and other issues should go here.
+
+|Info             | Value |
+|---              |----   |
+|Category         | Staff demographics      |
+|Scope            | Gender, Age, Seniority, Ethnicity |
+|Name             | HEMIS      |
+|URL              | http://www.dhet.gov.za/SitePages/UniversityEducation.aspx?RootFolder=%2FHEMIS%2FStaff      |
+|Date URL confirmed | 20190618 |
+|Format           | xls,xlsx (multiple tables)      |
+|License or conditions| Unclear/Unknown |
+|Date range for source| 1986-2017 |
+|Access mode      | Online |
+
+# Data elements
+* A table of
+* linked data elements 
+
