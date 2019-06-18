@@ -1,6 +1,6 @@
 # General comments
 
-Total Female Associate Professor Age staff by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
+Female Associate Professor Age staff by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
