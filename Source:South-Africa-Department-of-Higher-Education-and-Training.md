@@ -6,6 +6,7 @@ Some text here on where the data is obtained from, what it is used for and other
 |---              |----   |
 |Category         | Staff demographics      |
 |Scope            | 3.3-3.5 Gender, Age, Ethnicity, Rank, Seniority, Qualification |
+|Institutional level | National, Institution |
 |Staff type       | Professional - Instruction/Research, Executive/Administrative/Managerial, Specialist/Support, Non-Professional |
 |Name             | HEMIS      |
 |URL              | http://www.dhet.gov.za/SitePages/UniversityEducation.aspx?RootFolder=%2FHEMIS%2FStaff |
