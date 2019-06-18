@@ -1,0 +1,8 @@
+This is the index for the COKI Code Book documenting the data sources we have for the COKI project. When adding a new source create a page for it based on ##TODO:Template## and then link to it from here.
+
+# Data Category
+## Sources
+
+# Staff demographic diversity data
+## UK HESA
+## Australian DoE
