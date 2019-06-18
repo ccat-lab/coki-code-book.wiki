@@ -6,7 +6,7 @@ Total white staff by university from Table 3.3 of the DHET HEMIS Data. Headcount
 
 |Info | Value|
 |-----|------|
-|Source| South Africa DHET 3.3|
+|Source| South Africa DHET|
 |Category| Staff demographics|
 |Scope | Ethnicity-Race |
 |Type| int |
