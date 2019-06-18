@@ -5,4 +5,6 @@ This is the index for the COKI Code Book documenting the data sources we have fo
 
 # Staff demographic diversity data
 ## UK HESA
-## Australian DoE
+## Australia DoE
+## South Africa DHET
+## New Zealand MoE
