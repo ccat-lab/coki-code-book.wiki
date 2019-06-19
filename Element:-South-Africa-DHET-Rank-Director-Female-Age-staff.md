@@ -1,6 +1,6 @@
 # General comments
 
-Director Female Age staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
+Rank Director Female Age staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
@@ -8,7 +8,7 @@ Director Female Age staff by university from Table 3.3 of the DHET HEMIS Data. H
 |-----|------|
 |Source| South Africa DHET|
 |Category| Staff demographics|
-|Scope | Gender|
+|Scope | Gender-Rank|
 |Type| int |
 |Unit of measure | Headcount, Full Time |
 |Time range | 2001-2017 |
