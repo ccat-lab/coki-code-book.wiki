@@ -9,7 +9,7 @@ Some text here on where the data is obtained from, what it is used for and other
 |Scope            | Academic staff by university: Ethnic group, Gender x Full Part time , Ethnic x Full Part time, Staff type x Ethnic x Gender; Academic staff all universities x Age x Gender; Non-academic staff: Designation, Age group x Full Part time,  Ethnic Group x Full Part time     |
 |Name             |  Ministry of Education     |
 |URL              |  https://www.educationcounts.govt.nz/statistics/tertiary-education/resources     |
-|Date URL confirmed |
+|Date URL confirmed | 20190619 |
 |Format           | xlsx      |
 |License or conditions| licensed for re-use under the Creative Commons Attribution 4.0 International |
 |Date range for source| 2012-2017 |
