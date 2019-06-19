@@ -1,6 +1,6 @@
 # General comments
 
-Total Associate Professor Unknown [Gender] Age staff by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
+Total Rank Associate Professor Unknown [Gender] by Age staff by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
@@ -11,7 +11,7 @@ Total Associate Professor Unknown [Gender] Age staff by university from Table 3.
 |Scope | Rank-Gender-Age |
 |Type| int |
 |Unit of measure | Headcount, Full Time |
-|Time range | 2001 |
+|Time range | 2001-2017 |
 |Time type | Unknown (presume census date end of year)|
 
 # COKI characteristics
