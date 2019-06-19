@@ -1,6 +1,6 @@
 # General comments
 
-Director Male Age staff by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
+Rank Director Male by Age staff by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
