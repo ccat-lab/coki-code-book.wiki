@@ -1,6 +1,6 @@
 # General comments
 
-Total coloured staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
+Total Professional_Non-Professional coloured staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
@@ -8,10 +8,10 @@ Total coloured staff by university from Table 3.3 of the DHET HEMIS Data. Headco
 |-----|------|
 |Source| South Africa DHET|
 |Category| Staff demographics|
-|Scope | Ethnicity-Race |
+|Scope | Ethnicity-Race-Personnel |
 |Type| int |
 |Unit of measure | Headcount, Full Time |
-|Time range | 2001 |
+|Time range | 2001-2017 |
 |Time type | Unknown (presume census date end of year)|
 
 # COKI characteristics
