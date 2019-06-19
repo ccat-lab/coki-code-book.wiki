@@ -8,7 +8,7 @@ Total staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of pe
 |-----|------|
 |Source| South Africa DHET|
 |Category| Staff demographics|
-|Scope | Ethnicity-Race, Professional, no-professional |
+|Scope | Ethnicity-Race, Professional, non-professional |
 |Type| int |
 |Unit of measure | Headcount, Full Time |
 |Time range | 2001-2017 |
