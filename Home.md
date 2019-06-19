@@ -7,4 +7,4 @@ This is the index for the COKI Code Book documenting the data sources we have fo
 ## UK HESA
 ## Australia DoE
 ## [South Africa DHET](https://github.com/ccat-lab/coki-code-book/wiki/Source:South-Africa-Department-of-Higher-Education-and-Training)
-## New Zealand MoE
+## [New Zealand MoE](https://github.com/ccat-lab/coki-code-book/wiki/Source:-New-Zealand-Ministry-of-Education)
