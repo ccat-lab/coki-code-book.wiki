@@ -1,6 +1,6 @@
 # General comments
 
-Director Age Total staff by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
+Rank Director by Age Total staff by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
@@ -11,7 +11,7 @@ Director Age Total staff by university from Table 3.5 of the DHET HEMIS Data. He
 |Scope | Rank-Gender-Age |
 |Type| int |
 |Unit of measure | Headcount, Full Time |
-|Time range | 2001 |
+|Time range | 2001-2017 |
 |Time type | Unknown (presume census date end of year)|
 
 # COKI characteristics
