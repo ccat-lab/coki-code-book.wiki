@@ -1,6 +1,6 @@
 # General comments
 
-Unknown staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
+Unknown gender staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
@@ -8,10 +8,10 @@ Unknown staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of 
 |-----|------|
 |Source| South Africa DHET|
 |Category| Staff demographics|
-|Scope | Gender|
+|Scope | Gender, Professional, non-Professional|
 |Type| int |
 |Unit of measure | Headcount, Full Time |
-|Time range | 2001 |
+|Time range | 2001-2017 |
 |Time type | Unknown (presume census date end of year)|
 
 # COKI characteristics
