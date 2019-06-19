@@ -4,12 +4,14 @@ Some text here on where the data is obtained from, what it is used for and other
 
 |Info             | Value |
 |---              |----   |
-|Category         |       |
-|Scope            |       |
-|Name             |       |
-|URL              |       |
+|Category         | Staff demographics      |
+|Institutional level|National, institutional |
+|Scope            | Academic staff by university: Ethnic group, Gender x Full Part time , Ethnic x Full Part time, Staff type x Ethnic x Gender; Academic staff all universities x Age x Gender; Non-academic staff: Designation, Age group x Full Part time,  Ethnic Group x Full Part time     |
+|Name             |  Ministry of Education     |
+|URL              |  https://www.educationcounts.govt.nz/statistics/tertiary-education/resources     |
+|Date URL confirmed |
 |Format           | xlsx      |
-|License or conditions| unknown |
+|License or conditions| licensed for re-use under the Creative Commons Attribution 4.0 International |
 |Date range for source| 2012-2017 |
 |Access mode      | by request |
 
