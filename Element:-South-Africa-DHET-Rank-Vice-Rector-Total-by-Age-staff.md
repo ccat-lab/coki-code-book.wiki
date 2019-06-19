@@ -1,6 +1,6 @@
 # General comments
 
-Vice-Rector Age Total staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
+Rank Vice-Rector Age Total staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
@@ -8,10 +8,10 @@ Vice-Rector Age Total staff by university from Table 3.3 of the DHET HEMIS Data.
 |-----|------|
 |Source| South Africa DHET|
 |Category| Staff demographics|
-|Scope | Gender|
+|Scope | Gender-Age|
 |Type| int |
 |Unit of measure | Headcount, Full Time |
-|Time range | 2001 |
+|Time range | 2001-2-17 |
 |Time type | Unknown (presume census date end of year)|
 
 # COKI characteristics
