@@ -8,7 +8,7 @@ Some text here on where the data is obtained from, what it is used for and other
 |Scope            |       |
 |Name             |       |
 |URL              |       |
-|Format           | csv/JSON/API      |
+|Format           | csv      |
 |License or conditions|  |
 |Date range for source|  |
 |Access mode      | Online/by request/fee|
