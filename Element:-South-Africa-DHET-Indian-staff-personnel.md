@@ -1,6 +1,6 @@
 # General comments
 
-Total Indian staff personnel by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
+Indian staff Professional_Non-Professional by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
