@@ -20,5 +20,6 @@ Some text here on where the data is obtained from, what it is used for and other
 * [New Zealand MoE Academic staff by Ethnic group by year by university Headcount of permanent staff 2016-2017](https://github.com/ccat-lab/coki-code-book/wiki/Element:-New-Zealand-MoE-Academic-staff-by-Ethnic-group-by-year-by-university-2016-2017)
 * [Element: New Zealand MoE Academic staff Females by Tenure by Year by University 2002 2015](https://github.com/ccat-lab/coki-code-book/wiki/Element:-New-Zealand-MoE-Academic-staff-Females-by-Tenure-by-Year-by-University-2002-2015)
 * [Element: New Zealand MoE Academic staff Males by Tenure by Year by University Headcount FTE 2002 2015](https://github.com/ccat-lab/coki-code-book/wiki/Element:-New-Zealand-MoE-Academic-staff-Males-by-Tenure-by-Year-by-University-Headcount-FTE-2002-2015)
+* [Element: New Zealand MoE Academic staff Total by Tenure by Year by University Headcount FTE 2002 2015](https://github.com/ccat-lab/coki-code-book/wiki/Element:-New-Zealand-MoE-Academic-staff-Total-by-Tenure-by-Year-by-University-Headcount-FTE-2002-2015)
 * linked data elements 
 
