@@ -20,7 +20,7 @@ Some text here on where the data is obtained from, what it is used for and other
 
 * [Total Coloured Full time staff](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Coloured-staff)
 * [Total Indian Full time staff](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Indian-staff)
-* [African personnel Professional_non-Professional by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-African-personnel)(https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-African-staff)
+* [African personnel Professional_non-Professional by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-African-personnel)
 * [Total Male Full time staff](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Male-staff)
 * [Total Female Full time staff](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Female-staff)
 * [Total Unknown Full time staff](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Unknown-staff)
