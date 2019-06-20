@@ -1,6 +1,6 @@
  General comments
 
-Total Professor Total Age staff by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
+Rank Professor Total Age staff by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
