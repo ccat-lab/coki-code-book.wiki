@@ -1,6 +1,6 @@
 # General comments
 
-Unknown gender staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
+Unknown gender staff personnel by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
