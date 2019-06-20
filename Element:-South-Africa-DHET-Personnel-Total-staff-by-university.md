@@ -1,6 +1,6 @@
 # General comments
 
-Personnel Total staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
+Total Professional Non-professional personnel by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
