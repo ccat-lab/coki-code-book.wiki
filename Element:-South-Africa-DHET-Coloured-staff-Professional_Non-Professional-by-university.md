@@ -1,6 +1,6 @@
 # General comments
 
-Total Professional_Non-Professional coloured staff by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
+Coloured staff Professional_Non-Professional by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
