@@ -21,7 +21,7 @@ Some text here on where the data is obtained from, what it is used for and other
 * [Coloured staff Professional_Non-Professional by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Coloured-staff-Professional_Non-Professional-by-university)
 * [Indian staff Professional_Non-Professional by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Indian-staff-personnel)
 * [African personnel Professional_non-Professional by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-African-personnel)
-* [Personnel Total staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Personnel-Total-staff-by-university)
+* [Total Professional Non-professional personnel by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Total-Professional-Non-Professional-Personnel-by-university)
 * [Rank Associate Professor Age Total staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Rank-Associate-Professor-Total-staff)
 * [Rank Director by Age Total staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Rank-Director-Age-Total-staff)
 * [Rank Director Female Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Rank-Director-Female-Age-staff)
