@@ -45,7 +45,14 @@ Some text here on where the data is obtained from, what it is used for and other
 * [Rank Female Associate Professor by Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:South-African-DHET-Rank-Associate-Professor-Female-Age)
 * [Rank Male Associate Professor staff by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:South-African-DHET-Rank-Associate-Professor-Male-by-Age)
 * [Rank Associate Professor Unknown [Gender] by Age staff](https://github.com/ccat-lab/coki-code-book/wiki/Element:South-African-DHET-Rank-Associate-Professor-Unknown-%5BGender%5D-Age)
-* 
+* [Rank Female Senior Lecturer by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Female-Senior-Lecturer-by-Age-by-university)
+* [Rank Male Senior Lecturer by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Male-Senior-Lecturer-by-Age-by-university)
+* [Rank Senior Lecturer unknown gender by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Senior-Lecturer-unknown-gender-by-Age-by-university)
+* [Rank Senior Lecturer Total by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Senior-Lecturer-Total-by-Age-by-university)
+* [Rank Lecturer unknown gender by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Lecturer-unknown-gender-by-Age-by-university)
+* [Rank Male Lecturer by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Male-Lecturer-by-Age-by-university)
+* [Rank Female Lecturer by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Female-Lecturer-by-Age-by-university)
+* [Rank Total Lecturer by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Total-Lecturer-by-Age-by-university)
 * linked data elements 
 
 
