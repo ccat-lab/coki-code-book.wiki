@@ -1,6 +1,6 @@
 # General comments
 
-Academic staff by Ethnic group by year by university Headcount of permanent staff 2012-2015.
+Academic staff by Ethnic group by year by university Headcount of permanent staff 2012-2015 from Ethnic group of NZ_0321_Universities_Workforce Data_gender_ethnicity_2000-2017
 
 # General characteristics
 
