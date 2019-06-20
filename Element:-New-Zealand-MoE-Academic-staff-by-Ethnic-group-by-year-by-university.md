@@ -1,0 +1,25 @@
+# General comments
+
+Academic staff by Ethnic group by year by university Headcount of permanent staff.
+
+# General characteristics
+
+|Info | Value|
+|-----|------|
+|Source| New Zealand MoE|
+|Category| Staff demographics|
+|Scope | Personnel-Ethnicity-European-Maori-Pacific peoples-Asian-Other-Unknown |
+|Type| int |
+|Unit of measure | Headcount, Full Time |
+|Time range | 2012-2015 |
+|Time type | Snapshot 1st week in August|
+
+# COKI characteristics
+
+|Info | Value |
+|---- |----   |
+|COKI data name |    |
+|Processing code|    |
+|Raw data location| nz_raw_data |
+|Processed data table |   |
+|Status | InProgress |
