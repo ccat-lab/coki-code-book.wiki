@@ -34,6 +34,18 @@ Some text here on where the data is obtained from, what it is used for and other
 * [Rank Director Unknown Gender by Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Rank-Director-Unknown-gender-Age-staff)
 * [Vice-Rector Female Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Rank-Vice-Rector-Female-Age-staff)
 * [Rank Vice-Rector Male by Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Rank-Vice-Rector-Male-by-Age-staff)
-
+* [Unknown gender staff personnel by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Unknown-gender-staff-personnel)
+* [Total white personnel by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-White-Personnel)
+* [Total Female Rank Professor Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:South-African-DHET-Professor-Female-Age)
+* [Rank Male Professor Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:South-African-DHET-Professor-Male-Age)
+* [Rank Professor Total Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:South-African-DHET-Professor-Total-Age)
+* [Rank Director Female Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Rank-Director-Female-Age-staff)
+* [Rank Director Male by Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Rank-Director-Female-Age-staff)
+* [Rank Director Unknown Gender by Age staff](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Rank-Director-Unknown-gender-Age-staff)
+* [Rank Female Associate Professor by Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:South-African-DHET-Rank-Associate-Professor-Female-Age)
+* [Rank Male Associate Professor staff by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:South-African-DHET-Rank-Associate-Professor-Male-by-Age)
+* [Rank Associate Professor Unknown [Gender] by Age staff](https://github.com/ccat-lab/coki-code-book/wiki/Element:South-African-DHET-Rank-Associate-Professor-Unknown-%5BGender%5D-Age)
+* 
 * linked data elements 
+
 
