@@ -1,6 +1,6 @@
 # General comments
 
-Total South African personnel Professional_non-Professional by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
+African personnel Professional_non-Professional by university from Table 3.3 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
