@@ -1,6 +1,6 @@
 # General comments
 
-Rank Lecturer Male by Age by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
+Rank Male Lecturer by Age by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
