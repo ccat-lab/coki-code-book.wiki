@@ -1,4 +1,4 @@
- General comments
+# General comments
 
 Rank Female Lecturer by Age by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
 
