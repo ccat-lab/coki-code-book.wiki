@@ -17,6 +17,6 @@ Some text here on where the data is obtained from, what it is used for and other
 
 # Data elements
 * [Academic staff by Ethnic group by year by university 2012-2015](https://github.com/ccat-lab/coki-code-book/wiki/Element:-New-Zealand-MoE-Academic-staff-by-Ethnic-group-by-year-by-university)
-* [Element: New Zealand MoE Academic staff by Ethnic group by year by university 2016-2017](https://github.com/ccat-lab/coki-code-book/wiki/Element:-New-Zealand-MoE-Academic-staff-by-Ethnic-group-by-year-by-university-2016-2017)
+* [Academic staff by Ethnic group by year by university 2016-2017](https://github.com/ccat-lab/coki-code-book/wiki/Element:-New-Zealand-MoE-Academic-staff-by-Ethnic-group-by-year-by-university-2016-2017)
 * linked data elements 
 
