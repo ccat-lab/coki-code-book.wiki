@@ -30,7 +30,7 @@ Some text here on where the data is obtained from, what it is used for and other
 * [Vice-Rector Female Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Rank-Vice-Rector-Female-Age-staff)
 * [Rank Vice-Rector Male by Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Rank-Vice-Rector-Male-by-Age-staff)
 * [Unknown gender staff personnel by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-Unknown-gender-staff-personnel)
-* [White Professional non-Professional personnel by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-White-Personnel)
+* [Total white personnel by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:-South-Africa-DHET-White-Personnel)
 * [Total Female Rank Professor Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:South-African-DHET-Professor-Female-Age)
 * [Rank Male Professor Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:South-African-DHET-Professor-Male-Age)
 * [Rank Professor Total Age staff by university](https://github.com/ccat-lab/coki-code-book/wiki/Element:South-African-DHET-Professor-Total-Age)
