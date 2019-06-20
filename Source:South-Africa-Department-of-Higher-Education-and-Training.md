@@ -53,6 +53,15 @@ Some text here on where the data is obtained from, what it is used for and other
 * [Rank Male Lecturer by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Male-Lecturer-by-Age-by-university)
 * [Rank Female Lecturer by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Female-Lecturer-by-Age-by-university)
 * [Rank Total Lecturer by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Total-Lecturer-by-Age-by-university)
+* [Rank Total Junior Lecturer by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Total-Junior-Lecturer-by-Age-by-university)
+* [Rank Female Junior Lecturer by Age by university ](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Female-Junior-Lecturer-by-Age-by-university)
+* [Rank Male Junior Lecturer by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Male-Junior-Lecturer-by-Age-by-university)
+* [Rank Junior Lecturer Unknown Gender by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Junior-Lecturer-Unknown-Gender-by-Age-by-university)
+* [Rank Male Below Junior Lecturer by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Male-Below-Junior-Lecturer-by-Age-by-university)
+* [Rank Female Below Junior Lecturer by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Female-Below-Junior-Lecturer-by-Age-by-university)
+* [Rank Below Junior Lecturer Unknown Gender by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Below-Junior-Lecturer-Unknown-Gender-by-Age-by-university)
+* [Rank Below Junior Lecturer Total by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Below-Junior-Lecturer-Total-by-Age-by-university)
+* [Rank Undesignated Other Total by Age by university fro](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Undesignated-Other-Total-by-Age-by-university)
 * linked data elements 
 
 
