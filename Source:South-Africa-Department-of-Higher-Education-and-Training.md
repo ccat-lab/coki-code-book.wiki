@@ -62,6 +62,13 @@ Some text here on where the data is obtained from, what it is used for and other
 * [Rank Below Junior Lecturer Unknown Gender by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Below-Junior-Lecturer-Unknown-Gender-by-Age-by-university)
 * [Rank Below Junior Lecturer Total by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Below-Junior-Lecturer-Total-by-Age-by-university)
 * [Rank Undesignated Other Total by Age by university fro](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Undesignated-Other-Total-by-Age-by-university)
+* [Rank Undesignated Unknown Gender by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Undesignated-Unknown-Gender-by-Age-by-university)
+* [Rank Undesignated Other Male by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Undesignated-Other-Male-by-Age-by-university)
+* [Rank Undesignated Other Female by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Undesignated-Other-Female-by-Age-by-university)
+* [Rank Total Female by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Total-Female-by-Age-by-university)
+* [Rank Total Male by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Total-Male-by-Age-by-university)
+* [Rank Total Unknown gender by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Total-Unknown-gender-by-Age-by-university)
+* [Rank Total all Genders by Age by university](https://github.com/ccat-lab/coki-code-book/wiki/Rank-Total-all-Genders-by-Age-by-university)
 * linked data elements 
 
 
