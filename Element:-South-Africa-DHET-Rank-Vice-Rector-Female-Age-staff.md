@@ -1,6 +1,6 @@
 # General comments
 
-Vice-Rector Female Age staff by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
+Rank Vice-Rector Female Age staff by university from Table 3.5 of the DHET HEMIS Data. Headcount of permanent staff.
 
 # General characteristics
 
