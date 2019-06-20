@@ -1,5 +1,5 @@
 # General comments
-Academic staff total by Tenure by Year by University Headcount, FTE, 2002-2015 from Gender x Full Part Time of  NZ_0321_Universities_Workforce Data_gender_ethnicity_2000-2017
+New Zealand MoE Academic staff total by Tenure by Year by University Headcount FTE 2002-2015 from Gender x Full Part Time of  NZ_0321_Universities_Workforce Data_gender_ethnicity_2000-2017
 
 # General characteristics
 
