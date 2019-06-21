@@ -1,0 +1,25 @@
+# General comments
+
+Number of Academic staff type/group by university, Age group, Total, 2012-2015 from NZ_0321_Universities_Workforce Data_gender_ethnicity_2000-2017
+
+# General characteristics
+
+|Info | Value|
+|-----|------|
+|Source| New Zealand MoE|
+|Category| Staff demographics|
+|Scope | Staff type-Age-Gender |
+|Type| int |
+|Unit of measure | Headcount|
+|Time range | 2012-2015 |
+|Time type | snapshot first week of August|
+
+# COKI characteristics
+
+|Info | Value |
+|---- |----   |
+|COKI data name |    |
+|Processing code|    |
+|Raw data location| nz_raw_data |
+|Processed data table |   |
+|Status | InProgress |
