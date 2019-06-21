@@ -1,6 +1,6 @@
 # General comments
 
-Number of Academic staff by university, ethnicity, gender, full time/part time , staff group 2012-2015 from NZ_0321_Universities_Workforce Data_gender_ethnicity_2000-2017
+Number of Academic staff type/group by university, Ethnic group, Females, Part time,  2012-2015 from NZ_0321_Universities_Workforce Data_gender_ethnicity_2000-2017
 
 # General characteristics
 
