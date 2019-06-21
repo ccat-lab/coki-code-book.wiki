@@ -10,7 +10,7 @@ Number of Academic staff type/group by university, Ethnic group, Males, Part tim
 |Category| Staff demographics|
 |Scope | Staff type-Ethnic Group-European-Maori-Pacific peoples-Asian-Other-Total |
 |Type| int |
-|Unit of measure | Headcount, Full Time/Part time |
+|Unit of measure | Headcount, Part time |
 |Time range | 2012-2015 |
 |Time type | Snapshot 1st week in August|
 
