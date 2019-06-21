@@ -37,5 +37,6 @@ Some text here on where the data is obtained from, what it is used for and other
 * [Element: New Zealand MoE Academic staff universities, staff designation, age group Total 2012 2015](https://github.com/ccat-lab/coki-code-book/wiki/Element:-New-Zealand-MoE-Academic-staff---universities,-staff-designation,--age-group-Total-2012-2015)
 * [Element: New Zealand MoE Academic staff universities, staff designation, age group Total 2016 2017](https://github.com/ccat-lab/coki-code-book/wiki/Element:-New-Zealand-MoE-Academic-staff-universities,-staff-designation,--age-group-Total-2016-2017)
 * [Element: New Zealand MoE Academic staff universities, staff designation, age group Males 2016 2017](https://github.com/ccat-lab/coki-code-book/wiki/Element:-New-Zealand-MoE-Academic-staff-universities,-staff-designation,--age-group-Males-2016-2017)
+* E[lement: New Zealand MoE Academic staff universities, staff designation, age group Females 2016 2017](https://github.com/ccat-lab/coki-code-book/wiki/Element:-New-Zealand-MoE-Academic-staff-universities,-staff-designation,--age-group-Females-2016-2017)
 * linked data elements 
 
