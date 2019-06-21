@@ -10,7 +10,7 @@ Number of Academic staff type/group by university, Ethnic group, Part time, Tota
 |Category| Staff demographics|
 |Scope | Staff type-Ethnic Group-European-Maori-Pacific peoples-Asian-Other-Total Gender |
 |Type| int |
-|Unit of measure | Headcount, Full time |
+|Unit of measure | Headcount, Part time |
 |Time range | 2016-2017 |
 |Time type | full calendar year|
 
